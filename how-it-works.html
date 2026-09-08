@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Platform Growth Loop | Ranking.lk</title>
+    <meta name="description" content="Learn how Ranking.lk works: Challenge, Rank, Practice, Improve, and Win rewards.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><polyline points='25,9 16,19 11,14 4,21' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        indigo: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81', 950: '#1e1b4b' },
+                        violet: { 50: '#f5f3ff', 100: '#ede9fe', 200: '#ddd6fe', 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed', 700: '#6d28d9', 800: '#5b21b6', 900: '#4c1d95', 950: '#2e1065' },
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <div class="w-full">
+        <div class="bg-[#0b1c33] text-white py-2 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-300 hidden sm:inline"><i class="fas fa-phone mr-1.5 text-amber-500"></i> +94 11 754 4801</span>
+                    <a href="/login" class="font-semibold hover:text-amber-500 transition flex items-center gap-1">Student Login →</a>
+                    <a href="/register" class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black px-4 py-1.5 rounded-lg transition-all text-xs shadow-md shadow-amber-500/30 hover:scale-105 flex items-center gap-1.5">
+                        👑 Free Challenge →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <header class="bg-[#f0f4f9] border-b border-gray-250 sticky top-0 z-50 transition-all duration-300 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0c2447] to-[#123e75] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-200">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-xl font-black text-[#0c2447] tracking-tight uppercase">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+
+                    <div class="hidden lg:flex items-center gap-6">
+                        <a href="index.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Home</a>
+                        <a href="students.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Student</a>
+                        <a href="how-it-works.html" class="text-sm font-bold text-amber-600 transition uppercase">How It Works</a>
+                        <a href="leaderboards.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Leaderboard</a>
+                        <a href="packages.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Packages</a>
+                        <a href="parents.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Parents</a>
+                        <a href="contact.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Contact</a>
+                    </div>
+
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-200 transition-colors">
+                        <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                        <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+                <div class="px-4 py-4 space-y-2">
+                    <a href="index.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Home</a>
+                    <a href="students.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Student</a>
+                    <a href="how-it-works.html" class="block px-4 py-2 text-sm font-bold text-amber-600 bg-amber-50 rounded-lg">How It Works</a>
+                    <a href="leaderboards.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Leaderboard</a>
+                    <a href="packages.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Packages</a>
+                    <a href="parents.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Parents</a>
+                    <a href="contact.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Contact</a>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="min-h-screen">
+        <section class="relative overflow-hidden bg-gradient-to-br from-indigo-900 to-indigo-950 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-none mb-4">
+                    How Ranking.lk Works
+                </h1>
+                <p class="text-indigo-200 leading-relaxed max-w-2xl mx-auto">
+                    විභාගයකට මුහුණ දීමේ සිට ජයග්‍රහණය දක්වා ඔබව රැගෙන යන සරල සහ විද්‍යාත්මක පියවර 6.
+                </p>
+            </div>
+        </section>
+
+        <!-- Step-by-step Grid -->
+        <section class="py-20 lg:py-28 bg-gradient-to-b from-slate-950 to-slate-900 overflow-hidden relative">
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                    <span class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/10 text-white text-xs font-bold uppercase tracking-widest rounded-full px-4 py-2 mb-6">
+                        Platform Flow එක
+                    </span>
+                    <h2 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-5">Challenge → Rank → Practice → Improve → Win</h2>
+                    <p class="text-slate-400 text-lg leading-relaxed">මේක studentsලා නැවත නැවත platform එකට ගේන growth loop එක. Parentsලාටත් value එක clearly පේනවා.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 relative">
+                    <!-- Step 1 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-indigo-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">emoji_events</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">01</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Ranking Challenge එකකට Join වෙන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Studentsලා same-grade competitions වලට same subject සහ same question set එකෙන් participate කරනවා.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-violet-500 to-violet-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">leaderboard</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">02</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Fair විදිහට Rank වෙන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Subject, school, district, province සහ islandwide level වලින් ranking පෙන්වනවා.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">psychology</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">03</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Weak Areas හඳුනාගන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Wrong answers සහ marks මගින් attention ඕන topics identify කරනවා.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">menu_book</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">04</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Smart විදිහට Practice කරන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Random papers වෙනුවට targeted practice papers වලින් ඉක්මනින් improve වෙන්න help කරනවා.</p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-amber-500 to-orange-500 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">trending_up</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">05</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Ranking Improve කරන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Studentsලා retry කරලා marks improve කරලා leaderboard එකේ ඉහළට යනවා.</p>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="group relative overflow-hidden rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 p-6 hover:bg-white/10 hover:border-white/20 hover:-translate-y-1 transition-all duration-300 reveal">
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 bg-gradient-to-br from-rose-500 to-pink-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                <span class="material-icons text-white">card_giftcard</span>
+                            </div>
+                            <span class="text-5xl font-black text-white/10">06</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Rewards Win කරන්න</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Top Rankers සහ Most Improved Studentsලට gifts, badges සහ recognition win කරන්න පුළුවන්.</p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-16 reveal">
+                    <a href="/register" class="btn-primary-king group relative inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl text-base shadow-xl overflow-hidden">
+                        <span class="text-xl">👑</span>
+                        <span class="relative z-10 font-black">Free Challenge එක Start කරන්න</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Box -->
+        <section class="py-16 bg-slate-50 text-center">
+            <div class="max-w-3xl mx-auto px-4 reveal">
+                <h2 class="text-3xl font-extrabold text-slate-900 mb-4 tracking-tight">Ready to begin your journey?</h2>
+                <p class="text-slate-600 mb-8 leading-relaxed">
+                    Register today for free, get access to standard challenges, start ranking, and start practicing smart.
+                </p>
+                <div class="flex gap-4 justify-center">
+                    <a href="/register" class="inline-flex items-center justify-center px-6 py-3.5 bg-[#0c2447] text-white font-bold rounded-xl text-sm hover:bg-[#123e75] transition">Start as Student</a>
+                    <a href="parents.html" class="inline-flex items-center justify-center px-6 py-3.5 bg-white border border-slate-300 text-slate-800 font-bold rounded-xl text-sm hover:bg-slate-100 transition">View as Parent</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0b1c33] text-gray-400 pt-16 pb-8 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+                <div class="lg:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 mb-5 group">
+                        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-lg font-black text-white uppercase tracking-tight">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+                    <p class="text-xs leading-relaxed text-gray-400 max-w-xs mb-6">
+                        Sri Lanka's premier academic competition and student ranking platform.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Study</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">O/L Science Booster</a></li>
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">A/L Maths Mastery</a></li>
+                        <li><a href="leaderboards.html" class="hover:text-amber-500 transition">National Leaderboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Portal</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="/login" class="hover:text-amber-500 transition">Sign In</a></li>
+                        <li><a href="/register" class="hover:text-amber-500 transition">Register</a></li>
+                        <li><a href="how-it-works.html" class="hover:text-amber-500 transition">How It Works</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Contact</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li>+94 11 754 4801</li>
+                        <li>info@ranking.lk</li>
+                        <li>Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 text-center text-[10px] text-gray-500">
+                &copy; 2026 All Rights Reserved | RANKING.LK | Silicon Radon Networks (Pvt) Ltd
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

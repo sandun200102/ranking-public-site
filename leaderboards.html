@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Leaderboards - Top Performers | Ranking.lk</title>
+    <meta name="description" content="View islandwide, provincial, and district student rankings across all grades and subjects.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><polyline points='25,9 16,19 11,14 4,21' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        indigo: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81', 950: '#1e1b4b' },
+                        violet: { 50: '#f5f3ff', 100: '#ede9fe', 200: '#ddd6fe', 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed', 700: '#6d28d9', 800: '#5b21b6', 900: '#4c1d95', 950: '#2e1065' },
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <div class="w-full">
+        <div class="bg-[#0b1c33] text-white py-2 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-300 hidden sm:inline"><i class="fas fa-phone mr-1.5 text-amber-500"></i> +94 11 754 4801</span>
+                    <a href="/login" class="font-semibold hover:text-amber-500 transition flex items-center gap-1">Student Login →</a>
+                    <a href="/register" class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black px-4 py-1.5 rounded-lg transition-all text-xs shadow-md shadow-amber-500/30 hover:scale-105 flex items-center gap-1.5">
+                        👑 Free Challenge →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <header class="bg-[#f0f4f9] border-b border-gray-250 sticky top-0 z-50 transition-all duration-300 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0c2447] to-[#123e75] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-200">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-xl font-black text-[#0c2447] tracking-tight uppercase">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+
+                    <div class="hidden lg:flex items-center gap-6">
+                        <a href="index.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Home</a>
+                        <a href="students.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Student</a>
+                        <a href="how-it-works.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">How It Works</a>
+                        <a href="leaderboards.html" class="text-sm font-bold text-amber-600 transition uppercase">Leaderboard</a>
+                        <a href="packages.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Packages</a>
+                        <a href="parents.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Parents</a>
+                        <a href="contact.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Contact</a>
+                    </div>
+
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-200 transition-colors">
+                        <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                        <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+                <div class="px-4 py-4 space-y-2">
+                    <a href="index.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Home</a>
+                    <a href="students.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Student</a>
+                    <a href="how-it-works.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">How It Works</a>
+                    <a href="leaderboards.html" class="block px-4 py-2 text-sm font-bold text-amber-600 bg-amber-50 rounded-lg">Leaderboard</a>
+                    <a href="packages.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Packages</a>
+                    <a href="parents.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Parents</a>
+                    <a href="contact.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Contact</a>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- MAIN LEADERBOARD CONTENT -->
+    <main class="min-h-screen">
+        <section class="relative overflow-hidden bg-gradient-to-br from-indigo-900 to-violet-950 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+                <span class="inline-flex items-center gap-1.5 bg-amber-500 text-slate-950 text-[10px] font-black uppercase px-3.5 py-1.5 rounded-full mb-4 tracking-wider">
+                    ♛ Official National Standings
+                </span>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-none mb-4">
+                    Official Leaderboards
+                </h1>
+                <p class="text-indigo-200 leading-relaxed max-w-2xl mx-auto">
+                    දිවයින පුරා සිටින දක්ෂතම සිසුන්ගේ ශ්‍රේණිගත කිරීම් සහ පාසල් මට්ටමේ ප්‍රගතිය.
+                </p>
+            </div>
+        </section>
+
+        <!-- Searchable Leaderboard Component -->
+        <section class="py-16 lg:py-24 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 rounded-3xl overflow-hidden shadow-2xl border border-white/10 p-6 lg:p-8 reveal">
+                    
+                    <!-- Filter Panel -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                        
+                        <!-- Grade Filter -->
+                        <div class="relative custom-select-wrapper" id="select-grade">
+                            <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Grade</label>
+                            <button type="button" class="select-btn w-full bg-slate-800 border border-slate-700/80 rounded-xl px-4 py-3 flex items-center justify-between text-left text-sm text-white font-semibold">
+                                <span class="selected-label">All Grades</span>
+                                <svg class="h-4 w-4 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                            </button>
+                            <div class="options-panel absolute z-30 mt-1 w-full rounded-xl bg-slate-900 border border-slate-800 shadow-2xl py-2 hidden">
+                                <div class="px-3 pb-2 border-b border-slate-800">
+                                    <input type="text" placeholder="Search Grade..." class="search-input w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 outline-none">
+                                </div>
+                                <div class="options-list max-h-48 overflow-y-auto mt-2 space-y-0.5 px-1 custom-scrollbar text-xs text-slate-300">
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="">All Grades</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Grade 10">Grade 10</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Grade 11">Grade 11 (O/L)</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Grade 12">Grade 12 (A/L)</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Grade 13">Grade 13 (A/L)</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Subject Filter -->
+                        <div class="relative custom-select-wrapper" id="select-subject">
+                            <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Subject</label>
+                            <button type="button" class="select-btn w-full bg-slate-800 border border-slate-700/80 rounded-xl px-4 py-3 flex items-center justify-between text-left text-sm text-white font-semibold">
+                                <span class="selected-label">All Subjects</span>
+                                <svg class="h-4 w-4 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                            </button>
+                            <div class="options-panel absolute z-30 mt-1 w-full rounded-xl bg-slate-900 border border-slate-800 shadow-2xl py-2 hidden">
+                                <div class="px-3 pb-2 border-b border-slate-800">
+                                    <input type="text" placeholder="Search Subject..." class="search-input w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-500 outline-none">
+                                </div>
+                                <div class="options-list max-h-48 overflow-y-auto mt-2 space-y-0.5 px-1 custom-scrollbar text-xs text-slate-300">
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="">All Subjects</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Science">Science</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Mathematics">Mathematics</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="English">English</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="Sinhala">Sinhala Language</div>
+                                    <div class="option-item cursor-pointer p-2 rounded hover:bg-indigo-600 hover:text-white" data-value="History">History</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Search Student / School Input -->
+                        <div class="lg:col-span-2">
+                            <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Search Student or School</label>
+                            <div class="relative">
+                                <input type="text" id="leaderboard-search-input" placeholder="Type student name or school..." class="w-full bg-slate-800 border border-slate-700/80 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:ring-2 focus:ring-indigo-500 outline-none">
+                                <span class="material-icons absolute right-3.5 top-3 text-slate-400 text-lg">search</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Leaderboard Table -->
+                    <div class="overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950/60">
+                        <table class="w-full text-left text-xs text-gray-300 border-collapse">
+                            <thead class="bg-slate-900 text-slate-400 uppercase tracking-wider border-b border-slate-800">
+                                <tr>
+                                    <th class="py-3.5 px-4 font-black">Rank</th>
+                                    <th class="py-3.5 px-4 font-black">Student</th>
+                                    <th class="py-3.5 px-4 font-black">School</th>
+                                    <th class="py-3.5 px-4 font-black">Grade</th>
+                                    <th class="py-3.5 px-4 font-black">Subject</th>
+                                    <th class="py-3.5 px-4 font-black text-right">Avg Score</th>
+                                    <th class="py-3.5 px-4 font-black text-center">Badge</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leaderboard-rows" class="divide-y divide-slate-850">
+                                <!-- Row 1 -->
+                                <tr class="leaderboard-row hover:bg-white/5 transition duration-150" data-name="Bimsara Sandaruwan" data-school="Royal College Colombo" data-grade="Grade 11" data-subject="Science">
+                                    <td class="py-4 px-4 font-black text-amber-400 text-base flex items-center gap-1.5">
+                                        <span>👑 #1</span>
+                                    </td>
+                                    <td class="py-4 px-4 font-extrabold text-white text-sm">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-black flex items-center justify-center text-xs">BS</div>
+                                            <span>Bimsara Sandaruwan</span>
+                                        </div>
+                                    </td>
+                                    <td class="py-4 px-4 text-slate-300 font-medium">Royal College, Colombo</td>
+                                    <td class="py-4 px-4"><span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-bold text-[10px]">Grade 11</span></td>
+                                    <td class="py-4 px-4 font-semibold text-indigo-300">Science</td>
+                                    <td class="py-4 px-4 text-right font-black text-emerald-400 text-sm">98.5%</td>
+                                    <td class="py-4 px-4 text-center">
+                                        <span class="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30 text-[10px] font-black uppercase">King of Month</span>
+                                    </td>
+                                </tr>
+
+                                <!-- Row 2 -->
+                                <tr class="leaderboard-row hover:bg-white/5 transition duration-150" data-name="Senuri Wickramasinghe" data-school="Visakha Vidyalaya" data-grade="Grade 11" data-subject="Mathematics">
+                                    <td class="py-4 px-4 font-black text-slate-200 text-base">
+                                        <span>🥈 #2</span>
+                                    </td>
+                                    <td class="py-4 px-4 font-extrabold text-white text-sm">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-slate-300 to-slate-400 text-slate-950 font-black flex items-center justify-center text-xs">SW</div>
+                                            <span>Senuri Wickramasinghe</span>
+                                        </div>
+                                    </td>
+                                    <td class="py-4 px-4 text-slate-300 font-medium">Visakha Vidyalaya, Colombo</td>
+                                    <td class="py-4 px-4"><span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-bold text-[10px]">Grade 11</span></td>
+                                    <td class="py-4 px-4 font-semibold text-indigo-300">Mathematics</td>
+                                    <td class="py-4 px-4 text-right font-black text-emerald-400 text-sm">96.0%</td>
+                                    <td class="py-4 px-4 text-center">
+                                        <span class="px-2.5 py-1 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-[10px] font-black uppercase">Island Top 5</span>
+                                    </td>
+                                </tr>
+
+                                <!-- Row 3 -->
+                                <tr class="leaderboard-row hover:bg-white/5 transition duration-150" data-name="Kavindu Perera" data-school="Dharmaraja College" data-grade="Grade 10" data-subject="Science">
+                                    <td class="py-4 px-4 font-black text-amber-600 text-base">
+                                        <span>🥉 #3</span>
+                                    </td>
+                                    <td class="py-4 px-4 font-extrabold text-white text-sm">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-600 to-yellow-600 text-slate-950 font-black flex items-center justify-center text-xs">KP</div>
+                                            <span>Kavindu Perera</span>
+                                        </div>
+                                    </td>
+                                    <td class="py-4 px-4 text-slate-300 font-medium">Dharmaraja College, Kandy</td>
+                                    <td class="py-4 px-4"><span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-bold text-[10px]">Grade 10</span></td>
+                                    <td class="py-4 px-4 font-semibold text-indigo-300">Science</td>
+                                    <td class="py-4 px-4 text-right font-black text-emerald-400 text-sm">94.5%</td>
+                                    <td class="py-4 px-4 text-center">
+                                        <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[10px] font-black uppercase">District Rank 1</span>
+                                    </td>
+                                </tr>
+
+                                <!-- Row 4 -->
+                                <tr class="leaderboard-row hover:bg-white/5 transition duration-150" data-name="Dinithi Jayasinghe" data-school="Mahinda College Galle" data-grade="Grade 12" data-subject="Mathematics">
+                                    <td class="py-4 px-4 font-black text-slate-400 text-base">#4</td>
+                                    <td class="py-4 px-4 font-extrabold text-white text-sm">
+                                        <div class="flex items-center gap-2.5">
+                                            <div class="w-8 h-8 rounded-full bg-slate-700 text-slate-200 font-black flex items-center justify-center text-xs">DJ</div>
+                                            <span>Dinithi Jayasinghe</span>
+                                        </div>
+                                    </td>
+                                    <td class="py-4 px-4 text-slate-300 font-medium">Southlands College, Galle</td>
+                                    <td class="py-4 px-4"><span class="px-2.5 py-1 rounded bg-slate-800 text-slate-300 font-bold text-[10px]">Grade 12</span></td>
+                                    <td class="py-4 px-4 font-semibold text-indigo-300">Mathematics</td>
+                                    <td class="py-4 px-4 text-right font-black text-emerald-400 text-sm">92.0%</td>
+                                    <td class="py-4 px-4 text-center">
+                                        <span class="px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[10px] font-black uppercase">Most Improved</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        
+                        <div id="leaderboard-empty" class="p-8 text-center text-slate-400 hidden">
+                            <span class="material-icons text-3xl mb-2 text-slate-500">search_off</span>
+                            <p class="text-sm">No matching rankers found for the selected filter criteria.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0b1c33] text-gray-400 pt-16 pb-8 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+                <div class="lg:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 mb-5 group">
+                        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-lg font-black text-white uppercase tracking-tight">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+                    <p class="text-xs leading-relaxed text-gray-400 max-w-xs mb-6">
+                        Sri Lanka's premier academic competition and student ranking platform.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Study</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">O/L Science Booster</a></li>
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">A/L Maths Mastery</a></li>
+                        <li><a href="leaderboards.html" class="hover:text-amber-500 transition">National Leaderboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Portal</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="/login" class="hover:text-amber-500 transition">Sign In</a></li>
+                        <li><a href="/register" class="hover:text-amber-500 transition">Register</a></li>
+                        <li><a href="how-it-works.html" class="hover:text-amber-500 transition">How It Works</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Contact</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li>+94 11 754 4801</li>
+                        <li>info@ranking.lk</li>
+                        <li>Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 text-center text-[10px] text-gray-500">
+                &copy; 2026 All Rights Reserved | RANKING.LK | Silicon Radon Networks (Pvt) Ltd
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

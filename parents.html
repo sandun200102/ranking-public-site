@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parents - Track Growth & Ranks | Ranking.lk</title>
+    <meta name="description" content="Parent progress portal to track child accuracy, weak area reports, and rank improvements in Sri Lanka.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><polyline points='25,9 16,19 11,14 4,21' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        indigo: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81', 950: '#1e1b4b' },
+                        violet: { 50: '#f5f3ff', 100: '#ede9fe', 200: '#ddd6fe', 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed', 700: '#6d28d9', 800: '#5b21b6', 900: '#4c1d95', 950: '#2e1065' },
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <div class="w-full">
+        <div class="bg-[#0b1c33] text-white py-2 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-300 hidden sm:inline"><i class="fas fa-phone mr-1.5 text-amber-500"></i> +94 11 754 4801</span>
+                    <a href="/login" class="font-semibold hover:text-amber-500 transition flex items-center gap-1">Student Login →</a>
+                    <a href="/register" class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black px-4 py-1.5 rounded-lg transition-all text-xs shadow-md shadow-amber-500/30 hover:scale-105 flex items-center gap-1.5">
+                        👑 Free Challenge →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <header class="bg-[#f0f4f9] border-b border-gray-250 sticky top-0 z-50 transition-all duration-300 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0c2447] to-[#123e75] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-200">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-xl font-black text-[#0c2447] tracking-tight uppercase">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+
+                    <div class="hidden lg:flex items-center gap-6">
+                        <a href="index.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Home</a>
+                        <a href="students.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Student</a>
+                        <a href="how-it-works.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">How It Works</a>
+                        <a href="leaderboards.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Leaderboard</a>
+                        <a href="packages.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Packages</a>
+                        <a href="parents.html" class="text-sm font-bold text-amber-600 transition uppercase">Parents</a>
+                        <a href="contact.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Contact</a>
+                    </div>
+
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-200 transition-colors">
+                        <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                        <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+                <div class="px-4 py-4 space-y-2">
+                    <a href="index.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Home</a>
+                    <a href="students.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Student</a>
+                    <a href="how-it-works.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">How It Works</a>
+                    <a href="leaderboards.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Leaderboard</a>
+                    <a href="packages.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Packages</a>
+                    <a href="parents.html" class="block px-4 py-2 text-sm font-bold text-amber-600 bg-amber-50 rounded-lg">Parents</a>
+                    <a href="contact.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Contact</a>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- MAIN PARENTS CONTENT -->
+    <main class="min-h-screen">
+        <section class="relative overflow-hidden bg-gradient-to-br from-violet-900 to-indigo-950 text-white py-20">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-cyan-400 via-indigo-500 to-violet-900"></div>
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+                <span class="inline-flex items-center gap-1.5 bg-violet-500/20 border border-violet-500/30 text-violet-200 text-xs font-bold uppercase tracking-widest rounded-full px-4 py-2 mb-6">
+                    For Parents
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-none mb-6">
+                    Know Your Child's <span class="bg-gradient-to-r from-cyan-400 to-indigo-300 bg-clip-text text-transparent">Real Academic Level.</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-indigo-200 leading-relaxed max-w-3xl mx-auto mb-10">
+                    දරුවාගේ සැබෑ ලකුණු මට්ටම, දුර්වල විෂය පථයන් (weak areas) සහ මාසික දියුණුව නිවැරදිව නිරීක්ෂණය කර සැබෑ ප්‍රගතියක් අත්කර දෙන්න.
+                </p>
+                <a href="/register" class="inline-flex items-center gap-2.5 px-8 py-4 bg-gradient-to-r from-violet-500 to-indigo-600 hover:from-violet-600 hover:to-indigo-700 text-white font-bold text-base rounded-2xl shadow-xl transition-all hover:scale-105 duration-200">
+                    Register as a Parent Free
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Feature Highlights -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                    <div class="bg-gradient-to-tr from-indigo-50 to-violet-50 rounded-3xl p-8 border border-slate-200/60 shadow-xl reveal">
+                        <div class="bg-white rounded-2xl shadow-lg p-6 border border-slate-100">
+                            <h4 class="font-extrabold text-slate-900 mb-4">Parent Portal Preview</h4>
+                            <div class="space-y-4">
+                                <div class="p-3 bg-emerald-50 border border-emerald-100 rounded-xl flex justify-between items-center"><span class="text-sm font-semibold text-emerald-800">Child's Avg. Accuracy</span> <span class="font-extrabold text-emerald-700 text-lg">89%</span></div>
+                                <div class="p-3 bg-indigo-50 border border-indigo-100 rounded-xl flex justify-between items-center"><span class="text-sm font-semibold text-indigo-800">Improvement This Month</span> <span class="font-extrabold text-indigo-700 text-lg">↑ +18 Ranks</span></div>
+                                <div class="p-3 bg-violet-50 border border-violet-100 rounded-xl flex justify-between items-center"><span class="text-sm font-semibold text-violet-800">Assigned Practice Sets</span> <span class="font-extrabold text-violet-700 text-lg">4 Pending</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal">
+                        <h2 class="text-3xl font-extrabold text-slate-900 mb-6 tracking-tight">Complete Visibility. No more guessing.</h2>
+                        <p class="text-slate-600 leading-relaxed mb-6">
+                            දරුවාගේ විභාග ලකුණු පත්‍රවලින් ඔබ්බට ගිය සැබෑ ප්‍රගතියක් දැක ගැනීමට parent dashboard එක සහාය වේ. ශ්‍රී ලංකාවේ අනෙකුත් දරුවන් අතර ඔබගේ දරුවා සිටින තැන (district, national, school levels) පැහැදිලිව දැක ගත හැක.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start gap-3 text-slate-700 font-semibold"><span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs flex-shrink-0">✓</span> Real-time progress notifications</li>
+                            <li class="flex items-start gap-3 text-slate-700 font-semibold"><span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs flex-shrink-0">✓</span> Subject-wise performance tracking</li>
+                            <li class="flex items-start gap-3 text-slate-700 font-semibold"><span class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs flex-shrink-0">✓</span> Weekly weak-area diagnostic reports</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0b1c33] text-gray-400 pt-16 pb-8 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+                <div class="lg:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 mb-5 group">
+                        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-lg font-black text-white uppercase tracking-tight">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+                    <p class="text-xs leading-relaxed text-gray-400 max-w-xs mb-6">
+                        Sri Lanka's premier academic competition and student ranking platform.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Study</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">O/L Science Booster</a></li>
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">A/L Maths Mastery</a></li>
+                        <li><a href="leaderboards.html" class="hover:text-amber-500 transition">National Leaderboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Portal</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="/login" class="hover:text-amber-500 transition">Sign In</a></li>
+                        <li><a href="/register" class="hover:text-amber-500 transition">Register</a></li>
+                        <li><a href="how-it-works.html" class="hover:text-amber-500 transition">How It Works</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Contact</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li>+94 11 754 4801</li>
+                        <li>info@ranking.lk</li>
+                        <li>Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 text-center text-[10px] text-gray-500">
+                &copy; 2026 All Rights Reserved | RANKING.LK | Silicon Radon Networks (Pvt) Ltd
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

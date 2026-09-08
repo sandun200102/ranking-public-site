@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ranking.lk — Kingdom of Rankers</title>
+    <meta name="description" content="Contact the Ranking.lk team for student support, parent inquiries, and school partnerships across Sri Lanka.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><polyline points='25,9 16,19 11,14 4,21' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        indigo: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81', 950: '#1e1b4b' },
+                        violet: { 50: '#f5f3ff', 100: '#ede9fe', 200: '#ddd6fe', 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed', 700: '#6d28d9', 800: '#5b21b6', 900: '#4c1d95', 950: '#2e1065' },
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <div class="w-full">
+        <div class="bg-[#0b1c33] text-white py-2 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-gray-300 hidden sm:inline"><i class="fas fa-phone mr-1.5 text-amber-500"></i> +94 11 754 4801</span>
+                    <a href="/login" class="font-semibold hover:text-amber-500 transition flex items-center gap-1">Student Login →</a>
+                    <a href="/register" class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black px-4 py-1.5 rounded-lg transition-all text-xs shadow-md shadow-amber-500/30 hover:scale-105 flex items-center gap-1.5">
+                        👑 Free Challenge →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <header class="bg-[#f0f4f9] border-b border-gray-250 sticky top-0 z-50 transition-all duration-300 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div class="relative w-11 h-11 rounded-2xl bg-gradient-to-br from-[#0c2447] to-[#123e75] flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-200">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-xl font-black text-[#0c2447] tracking-tight uppercase">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+
+                    <div class="hidden lg:flex items-center gap-6">
+                        <a href="index.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Home</a>
+                        <a href="students.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Student</a>
+                        <a href="how-it-works.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">How It Works</a>
+                        <a href="leaderboards.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Leaderboard</a>
+                        <a href="packages.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Packages</a>
+                        <a href="parents.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Parents</a>
+                        <a href="contact.html" class="text-sm font-bold text-amber-600 transition uppercase">Contact</a>
+                    </div>
+
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-200 transition-colors">
+                        <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                        <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white">
+                <div class="px-4 py-4 space-y-2">
+                    <a href="index.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Home</a>
+                    <a href="students.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Student</a>
+                    <a href="how-it-works.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">How It Works</a>
+                    <a href="leaderboards.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Leaderboard</a>
+                    <a href="packages.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Packages</a>
+                    <a href="parents.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50">Parents</a>
+                    <a href="contact.html" class="block px-4 py-2 text-sm font-bold text-amber-600 bg-amber-50 rounded-lg">Contact</a>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- MAIN CONTACT CONTENT -->
+    <main class="min-h-screen">
+        <section class="relative bg-[#0c2447] text-white py-16 overflow-hidden">
+            <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
+                <div class="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-amber-500 blur-3xl"></div>
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-blue-500 blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 reveal">
+                <span class="inline-block bg-amber-500 text-slate-950 text-[10px] font-extrabold uppercase px-3 py-1 rounded-full tracking-wider">
+                    Support Helpline
+                </span>
+                <h1 class="text-4xl md:text-5xl font-black tracking-tight">Contact Us</h1>
+                <p class="text-sm text-gray-300 max-w-xl mx-auto leading-relaxed">
+                    Helpline එකට call කරන්න හෝ email කරන්න. අපි ඕනෑම ගැටලුවක් සදහා උදව් කිරීමට සූදානම්.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-[#eef2f6]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    
+                    <!-- Left column: Info cards -->
+                    <div class="lg:col-span-5 space-y-6 flex flex-col justify-between reveal">
+                        <div class="space-y-6">
+                            <div class="bg-white p-6 rounded-3xl border border-gray-200 shadow-sm flex gap-4 items-start hover:border-amber-500/30 transition">
+                                <div class="w-12 h-12 bg-amber-100 rounded-2xl flex items-center justify-center text-amber-500 flex-shrink-0">
+                                    <span class="material-icons">phone</span>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] font-bold text-gray-400 block uppercase">Phone Support (Call කරන්න)</span>
+                                    <h3 class="text-lg font-black text-[#0c2447] mt-0.5">+94 11 754 4801</h3>
+                                    <p class="text-xs text-gray-500 mt-1">Student & Parent support hotline (මුළු දිවයිනටම)</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-6 rounded-3xl border border-gray-200 shadow-sm flex gap-4 items-start hover:border-amber-500/30 transition">
+                                <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center text-[#0c2447] flex-shrink-0">
+                                    <span class="material-icons">email</span>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] font-bold text-gray-400 block uppercase">Email Support (ලියන්න)</span>
+                                    <h3 class="text-lg font-black text-[#0c2447] mt-0.5">info@ranking.lk</h3>
+                                    <p class="text-xs text-gray-500 mt-1">ඕනෑම විමසීමක් සදහා email කරන්න</p>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-6 rounded-3xl border border-gray-200 shadow-sm flex gap-4 items-start hover:border-amber-500/30 transition">
+                                <div class="w-12 h-12 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-600 flex-shrink-0">
+                                    <span class="material-icons">place</span>
+                                </div>
+                                <div>
+                                    <span class="text-[10px] font-bold text-gray-400 block uppercase">Main Office (ප්‍රධාන කාර්යාලය)</span>
+                                    <h3 class="text-lg font-black text-[#0c2447] mt-0.5">Colombo, Sri Lanka</h3>
+                                    <p class="text-xs text-gray-500 mt-1">Silicon Radon Networks (Pvt) Ltd</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Preview -->
+                        <div class="bg-white p-4 rounded-3xl border border-gray-200 shadow-sm">
+                            <div class="w-full h-44 rounded-2xl bg-slate-100 border border-slate-200 flex flex-col items-center justify-center text-center p-4">
+                                <span class="material-icons text-gray-400 text-3xl mb-2">map</span>
+                                <h4 class="text-xs font-bold text-[#0c2447]">Interactive Location Map</h4>
+                                <p class="text-[10px] text-gray-400 mt-1">Colombo, Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right column: Contact Form -->
+                    <div class="lg:col-span-7 bg-white p-8 rounded-3xl border border-gray-200 shadow-sm flex flex-col justify-between reveal">
+                        <div>
+                            <h3 class="text-xs font-black uppercase text-amber-500 tracking-wider mb-2">Query Form</h3>
+                            <h2 class="text-2xl font-black text-[#0c2447] mb-6">Send Us a Message (පණිවිඩයක් එවන්න)</h2>
+
+                            <form class="space-y-4" onsubmit="alert('පණිවිඩය සාර්ථකව යොමු කරන ලදි! (Message sent successfully!)'); return false;">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="text-[10px] text-gray-500 font-bold uppercase block mb-1">Your Name</label>
+                                        <input type="text" required placeholder="ඔබගේ නම" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-amber-500 text-slate-800">
+                                    </div>
+                                    <div>
+                                        <label class="text-[10px] text-gray-500 font-bold uppercase block mb-1">Email Address</label>
+                                        <input type="email" required placeholder="Email ලිපිනය" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-amber-500 text-slate-800">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="text-[10px] text-gray-500 font-bold uppercase block mb-1">Phone Number</label>
+                                        <input type="tel" required placeholder="දුරකථන අංකය" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-amber-500 text-slate-800">
+                                    </div>
+                                    <div>
+                                        <label class="text-[10px] text-gray-500 font-bold uppercase block mb-1">Inquiry Type</label>
+                                        <select class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-amber-500 text-slate-700">
+                                            <option>Student Support</option>
+                                            <option>Parent Support</option>
+                                            <option>School Partnership</option>
+                                            <option>Package Subscription Query</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label class="text-[10px] text-gray-500 font-bold uppercase block mb-1">Your Message</label>
+                                    <textarea rows="4" required placeholder="ඔබගේ පණිවිඩය මෙහි සටහන් කරන්න..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-amber-500 text-slate-800"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-black py-4 rounded-xl text-xs uppercase tracking-wider transition shadow-md hover:shadow-lg flex items-center justify-center gap-2">
+                                    <span>Send Message</span>
+                                    <span class="material-icons text-sm">send</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0b1c33] text-gray-400 pt-16 pb-8 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-gray-800">
+                <div class="lg:col-span-2">
+                    <a href="index.html" class="flex items-center gap-3 mb-5 group">
+                        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+                        </div>
+                        <div class="flex flex-col leading-none">
+                            <span class="text-lg font-black text-white uppercase tracking-tight">Ranking<span class="text-amber-500">.lk</span></span>
+                            <span class="text-[9px] font-bold text-gray-500 tracking-wider mt-0.5">WE MAKE KINGS</span>
+                        </div>
+                    </a>
+                    <p class="text-xs leading-relaxed text-gray-400 max-w-xs mb-6">
+                        Sri Lanka's premier academic competition and student ranking platform.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Study</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">O/L Science Booster</a></li>
+                        <li><a href="packages.html" class="hover:text-amber-500 transition">A/L Maths Mastery</a></li>
+                        <li><a href="leaderboards.html" class="hover:text-amber-500 transition">National Leaderboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Portal</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li><a href="/login" class="hover:text-amber-500 transition">Sign In</a></li>
+                        <li><a href="/register" class="hover:text-amber-500 transition">Register</a></li>
+                        <li><a href="how-it-works.html" class="hover:text-amber-500 transition">How It Works</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Contact</h4>
+                    <ul class="space-y-3 text-xs">
+                        <li>+94 11 754 4801</li>
+                        <li>info@ranking.lk</li>
+                        <li>Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 text-center text-[10px] text-gray-500">
+                &copy; 2026 All Rights Reserved | RANKING.LK | Silicon Radon Networks (Pvt) Ltd
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
