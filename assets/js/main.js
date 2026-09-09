@@ -1,6 +1,6 @@
 /**
  * Ranking.lk Standalone Public Site - Master JavaScript
- * Handles Mobile Menu, Carousel, Scroll Reveal, Leaderboard Filtering, FAQ Accordion
+ * Handles Mobile Menu, Carousel, Scroll Reveal, Leaderboard Filtering, FAQ Accordion, Mobile Image Slideshow
  */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -241,4 +241,72 @@ document.addEventListener('DOMContentLoaded', function () {
     if (leaderboardSearchInput) {
         leaderboardSearchInput.addEventListener('input', filterLeaderboard);
     }
+
+    // --------------------------------------------------------------------------
+    // 6. Mobile Image Slideshow (Section 2 - "Small Learners, Big Futures")
+    // Cross-fades between images inside #mobile-img-slider, mobile view only.
+    // --------------------------------------------------------------------------
+    const mobileSlider = document.getElementById('mobile-img-slider');
+    if (mobileSlider) {
+        const mobileSlides = mobileSlider.querySelectorAll('.mobile-slide-img');
+        if (mobileSlides.length > 1) {
+            let mobileCurrentIdx = 0;
+            setInterval(function () {
+                mobileSlides[mobileCurrentIdx].classList.remove('active');
+                mobileCurrentIdx = (mobileCurrentIdx + 1) % mobileSlides.length;
+                mobileSlides[mobileCurrentIdx].classList.add('active');
+            }, 3000); // swap every 3s — adjust as needed
+        }
+    }
+
+
+    // --------------------------------------------------------------------------
+// 7. Fixed Top Bar Group — collapsing utility bar + spacer sync + shadow
+// --------------------------------------------------------------------------
+const topBarGroup = document.getElementById('top-bar-group');
+const topBarSpacer = document.getElementById('top-bar-spacer');
+const utilityBar = document.getElementById('utility-bar');
+const mainHeader = document.getElementById('main-header');
+
+function syncTopBarSpacer() {
+    if (topBarGroup && topBarSpacer) {
+        topBarSpacer.style.height = topBarGroup.offsetHeight + 'px';
+    }
+}
+
+function handleTopBarScroll() {
+    const scrolled = window.scrollY > 10;
+
+    if (utilityBar) {
+        utilityBar.classList.toggle('collapsed', scrolled);
+    }
+    if (mainHeader) {
+        mainHeader.classList.toggle('shadow-md', scrolled);
+        mainHeader.classList.toggle('shadow-sm', !scrolled);
+    }
+
+    // Spacer height changes as the utility bar collapses/expands;
+    // sync after the transition finishes for a smooth, jump-free result.
+    syncTopBarSpacer();
+}
+
+if (topBarGroup && topBarSpacer) {
+    syncTopBarSpacer();
+    window.addEventListener('resize', syncTopBarSpacer);
+
+    // Mobile menu opening/closing also changes the group's height
+    const mobileMenuEl = document.getElementById('mobile-menu');
+    if (mobileMenuEl) {
+        const menuObserver = new MutationObserver(syncTopBarSpacer);
+        menuObserver.observe(mobileMenuEl, { attributes: true, attributeFilter: ['class'] });
+    }
+
+    // Keep spacer height accurate as the utility bar's max-height transitions
+    if (utilityBar) {
+        utilityBar.addEventListener('transitionend', syncTopBarSpacer);
+    }
+}
+
+window.addEventListener('scroll', handleTopBarScroll, { passive: true });
+handleTopBarScroll(); // set initial state on page load
 });
