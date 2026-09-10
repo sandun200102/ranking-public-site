@@ -65,8 +65,8 @@ main section.campus-section h4 {
     --font-s5-head: 'Sniglet', cursive;
     --font-s5-head-weight: 400;
     --font-s5-body: 'Sniglet', sans-serif;
-    --font-s5-body-weight: 800;
-    /* Section 6 - Partners & bottom CTA */
+    --font-s5-body-weight: 400;
+    /* Section 6 - Partners & bottom CTA (only used on the "Trusted Network" intro block now) */
     --font-s6-head: 'sans-serif', cursive;
     --font-s6-head-weight: 100;
     --font-s6-body: 'Sniglet', sans-serif;
@@ -100,8 +100,10 @@ header {
 
 /* ==========================================================================
    Per-section fonts
-   Each <section> inside <main> gets its own playful typeface (cycles 1-6
+   Each <section> inside <main> gets its own playful typeface (cycles 1-5
    in document order, same on every page), and <footer> gets its own pair.
+   Section 6 (Partners & bottom CTA) is handled separately below with the
+   default site font instead of the nth-of-type cycle.
    Headings (h1-h6) use the display face; everything else uses the body face.
    ========================================================================== */
 main section:nth-of-type(1) { font-family: var(--font-s1-body); font-weight: var(--font-s1-body-weight); }
@@ -139,17 +141,52 @@ main section:nth-of-type(5) h4, main section:nth-of-type(5) h5, main section:nth
     font-weight: var(--font-s5-head-weight);
 }
 
-main section:nth-of-type(6) { font-family: var(--font-s6-body); font-weight: var(--font-s6-body-weight); }
-main section:nth-of-type(6) h1, main section:nth-of-type(6) h2, main section:nth-of-type(6) h3,
-main section:nth-of-type(6) h4, main section:nth-of-type(6) h5, main section:nth-of-type(6) h6 {
-    font-family: var(--font-s6-head);
-    font-weight: var(--font-s6-head-weight);
-}
-
 footer { font-family: var(--font-footer-body); font-weight: var(--font-footer-body-weight); }
 footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 {
     font-family: var(--font-footer-head);
     font-weight: var(--font-footer-head-weight);
+}
+
+/* News section title override: weight 100 only, doesn't affect the news card headlines */
+.news-section-title {
+    font-weight: 100 !important;
+}
+
+/* ==========================================================================
+   Section 6: Partners & bottom CTA — default site font
+   Targeted by class (.partners-section) instead of nth-of-type, since the
+   unlabeled banner sections earlier on the page shift the sibling count.
+   ========================================================================== */
+main section.partners-section {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-weight: 400;
+}
+main section.partners-section h1, main section.partners-section h2, main section.partners-section h3,
+main section.partners-section h4, main section.partners-section h5, main section.partners-section h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 700;
+}
+
+/* Keep the original playful font on the "Trusted Network" intro block only */
+main section.partners-section .keep-s6-font {
+    font-family: var(--font-s6-body);
+    font-weight: var(--font-s6-body-weight);
+}
+main section.partners-section .keep-s6-font h2 {
+    font-family: var(--font-s6-head);
+    font-weight: var(--font-s6-head-weight);
+}
+
+/* Bottom CTA banner ("Connect with us...") — uses the default site font too;
+   swap the font-family below if you want it to look different from the
+   rest of the Partners section. */
+main section.partners-section .bottom-cta-font {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-weight: 400;
+}
+main section.partners-section .bottom-cta-font h3 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 800;
 }
 
 /* Custom Scrollbar */
@@ -286,12 +323,16 @@ footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 {
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
 }
 
+.mobile-slide-card {
+    background-color: #f8fafc;
+}
+
 .mobile-slide-img {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     opacity: 0;
     transition: opacity 1.2s ease-in-out;
 }
