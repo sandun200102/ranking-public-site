@@ -375,3 +375,11 @@ main section.partners-section .bottom-cta-font h3 {
 .glass-navbar.shadow-md {
     background-color: rgba(240, 244, 249, 0.85);
 }
+/* Hero slider card: pin the text card 5px from the left edge of the
+   viewport (instead of the previous centered/max-width container). */
+.hero-slide-wrap {
+    width: 100%;
+    padding-left: 5px;
+    padding-right: 1rem;
+    margin: 0;
+}
