@@ -383,3 +383,9 @@ main section.partners-section .bottom-cta-font h3 {
     padding-right: 1rem;
     margin: 0;
 }
+/* ==========================================================================
+   Gallery / Moments slideshow (full-width horizontal slider)
+   ========================================================================== */
+#gallery-track {
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
