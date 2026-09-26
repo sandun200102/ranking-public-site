@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Ranking.lk - Kingdom of Rankers</title>
+    <meta name="description" content="Read the Ranking.lk Privacy Policy to learn how we collect, use, and protect student, parent, and school data.">
+
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        indigo: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81', 950: '#1e1b4b' },
+                        violet: { 50: '#f5f3ff', 100: '#ede9fe', 200: '#ddd6fe', 300: '#c4b5fd', 400: '#a78bfa', 500: '#8b5cf6', 600: '#7c3aed', 700: '#6d28d9', 800: '#5b21b6', 900: '#4c1d95', 950: '#2e1065' },
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+    :root{
+        --rk-navy:#081b35;
+        --rk-blue:#0c2447;
+        --rk-blue-2:#123e75;
+        --rk-gold:#f59e0b;
+        --rk-gold-light:#fbbf24;
+        --rk-bg:#f5f7fb;
+        --rk-text:#172033;
+        --rk-muted:#64748b;
+        --rk-border:#e5eaf1;
+    }
+
+    html { scroll-behavior:smooth; }
+    body {
+        background:
+            radial-gradient(circle at 15% 10%, rgba(245,158,11,.035), transparent 28%),
+            radial-gradient(circle at 85% 35%, rgba(37,99,235,.035), transparent 30%),
+            var(--rk-bg);
+        color:var(--rk-text);
+    }
+
+    /* Premium navbar */
+    .glass-navbar{
+        background:rgba(255,255,255,.94)!important;
+        backdrop-filter:blur(18px);
+        -webkit-backdrop-filter:blur(18px);
+        box-shadow:0 10px 35px rgba(8,27,53,.07)!important;
+    }
+    #main-header a { transition:all .22s ease; }
+    #main-header .group img { filter:drop-shadow(0 5px 12px rgba(8,27,53,.10)); }
+
+    /* Hero */
+    .privacy-hero{
+        background:
+            radial-gradient(circle at 82% 25%, rgba(245,158,11,.20), transparent 24%),
+            radial-gradient(circle at 15% 90%, rgba(59,130,246,.18), transparent 28%),
+            linear-gradient(135deg,#07182e 0%,#0c2447 55%,#123e75 100%);
+        position:relative;
+        isolation:isolate;
+    }
+    .privacy-hero:before{
+        content:"";
+        position:absolute;
+        inset:0;
+        opacity:.09;
+        background-image:
+            linear-gradient(rgba(255,255,255,.45) 1px,transparent 1px),
+            linear-gradient(90deg,rgba(255,255,255,.45) 1px,transparent 1px);
+        background-size:44px 44px;
+        mask-image:linear-gradient(to bottom,black,transparent);
+        pointer-events:none;
+    }
+    .privacy-hero h1{
+        text-shadow:0 8px 30px rgba(0,0,0,.25);
+        letter-spacing:-.04em;
+    }
+    .legal-pill{
+        box-shadow:0 8px 25px rgba(245,158,11,.20);
+    }
+
+    /* Main content */
+    .privacy-layout{ position:relative; }
+    .privacy-card{
+        box-shadow:0 20px 60px rgba(8,27,53,.08)!important;
+        border-color:rgba(148,163,184,.24)!important;
+    }
+    .privacy-section{
+        position:relative;
+        padding:1.25rem 0 1.5rem;
+        border-bottom:1px solid #edf0f4;
+    }
+    .privacy-section:last-child{ border-bottom:0; padding-bottom:0; }
+    .privacy-section h2{
+        display:flex;
+        align-items:center;
+        gap:.75rem;
+        font-size:1.25rem;
+        letter-spacing:-.02em;
+    }
+    .privacy-section h2:before{
+        content:"";
+        width:4px;
+        height:28px;
+        border-radius:99px;
+        background:linear-gradient(180deg,var(--rk-gold),#f97316);
+        box-shadow:0 5px 15px rgba(245,158,11,.22);
+        flex:none;
+    }
+    .privacy-section p,
+    .privacy-section li{ font-size:.94rem; line-height:1.85; }
+    .privacy-section ul{
+        margin-top:.85rem;
+        padding-left:.25rem;
+    }
+    .privacy-section li{
+        padding:.35rem .25rem .35rem .15rem;
+        border-radius:.6rem;
+    }
+    .privacy-section li::marker{ color:var(--rk-gold); }
+    /* Contact block */
+    .contact-box{
+        background:
+          linear-gradient(135deg,rgba(12,36,71,.045),rgba(245,158,11,.055)),
+          #f8fafc!important;
+        border-color:#e7ebf2!important;
+        box-shadow:inset 0 1px 0 rgba(255,255,255,.9);
+    }
+
+    /* Footer */
+    footer{
+        background:
+          radial-gradient(circle at 80% 10%, rgba(18,62,117,.45), transparent 30%),
+          #081b35!important;
+    }
+    footer a{ transition:all .2s ease; }
+    footer a:hover{ transform:translateX(2px); }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar{ width:10px; }
+    ::-webkit-scrollbar-track{ background:#eef2f7; }
+    ::-webkit-scrollbar-thumb{
+        background:linear-gradient(#94a3b8,#64748b);
+        border-radius:999px;
+        border:2px solid #eef2f7;
+    }
+
+    @media (max-width:1023px){
+        .privacy-section p,.privacy-section li{font-size:.9rem;}
+    }
+    @media (max-width:640px){
+        .privacy-hero{padding-top:3.5rem!important;padding-bottom:3.5rem!important;}
+        .privacy-section{padding-top:1rem;padding-bottom:1.2rem;}
+        .privacy-section h2{font-size:1.08rem;}
+        .privacy-section h2:before{height:23px;width:3px;}
+        .privacy-card{padding:1.15rem!important;border-radius:1.35rem!important;}
+    }
+</style>
+
+</head>
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <div id="top-bar-group" class="w-full fixed top-0 inset-x-0 z-50">
+    <!-- Top Utility Bar: collapses away once the page is scrolled -->
+    <div id="utility-bar" class="utility-bar bg-[#0b1c33] text-white py-2 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+            <!-- Social Media Icons -->
+            <div class="flex items-center gap-3">
+                <a href="https://web.facebook.com/ranking.lk/?_rdc=1&_rdr" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-amber-500 transition"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <!-- Right Links -->
+            <div class="flex items-center gap-2 sm:gap-4 font-sans">
+                <span class="text-gray-300 hidden md:inline font-bold">
+                    <i class="fas fa-phone mr-1.5 text-amber-500"></i> +94 11 754 4801
+                </span>
+                <a href="/login" class="bg-gradient-to-r from-sky-400/50 to-white hover:from-sky-300/60 hover:to-slate-100 text-slate-950 font-bold px-3 sm:px-4 py-1.5 rounded-lg transition-all text-[10px] sm:text-xs shadow-md shadow-sky-400/20 hover:scale-105 flex items-center gap-1.5 whitespace-nowrap">
+                    Student Login <span class="text-[10px] font-bold hidden sm:inline">→</span>
+                </a>
+                <a href="/register" class="bg-gradient-to-r from-amber-400 via-orange-500 to-amber-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-bold px-3 sm:px-4 py-1.5 rounded-lg transition-all text-[10px] sm:text-xs shadow-md shadow-amber-500/30 hover:scale-105 flex items-center gap-1.5 whitespace-nowrap">
+                    👑 Free Challenge <span class="hidden sm:inline">→</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar: always stays visible -->
+<!-- Main Navbar -->
+<header id="main-header" class="glass-navbar border-b border-white/20 transition-shadow duration-300 shadow-sm">        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2 sm:gap-3 group" aria-label="Ranking.lk home">
+                    <img src="assets/images/ranking-logo.png" alt="Ranking.lk - Kingdom of Rankers" class="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-200">
+        
+                </a>
+                <!-- Desktop Nav Links -->
+                <div class="hidden lg:flex items-center gap-5 xl:gap-6">
+                    <a href="index.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Home</a>
+                    <a href="students.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Student</a>
+                    <a href="how-it-works.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">How It Works</a>
+                    <a href="leaderboards.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Leaderboard</a>
+                    <a href="packages.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Packages</a>
+                    <a href="parents.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Parents</a>
+                    <a href="contact.html" class="text-sm font-bold text-slate-800 hover:text-amber-500 transition uppercase">Contact</a>
+                </div>
+
+                <!-- Right Actions -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="leaderboards.html" class="inline-flex items-center gap-1.5 bg-[#0c2447] hover:bg-[#123e75] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        Search Ranking
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slate-800 hover:bg-slate-200 transition-colors" aria-label="Open menu" aria-expanded="false">
+                    <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white max-h-[calc(100vh-4rem)] overflow-y-auto">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Home</a>
+                <a href="students.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Student</a>
+                <a href="how-it-works.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">How It Works</a>
+                <a href="leaderboards.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Leaderboard</a>
+                <a href="packages.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Packages</a>
+                <a href="parents.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Parents</a>
+                <a href="contact.html" class="block px-4 py-2 text-sm font-bold text-slate-800 hover:bg-slate-50 hover:text-amber-500 rounded-lg">Contact</a>
+                <a href="leaderboards.html" class="flex items-center gap-1.5 px-4 py-2 text-sm font-bold text-white bg-[#0c2447] rounded-lg mt-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    Search Ranking
+                </a>
+            </div>
+        </div>
+    </header>
+</div>
+<div id="top-bar-spacer"></div>
+    <!-- MAIN PRIVACY POLICY CONTENT -->
+    <main class="min-h-screen">
+        <section class="privacy-hero relative text-white py-20 overflow-hidden">
+            <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
+                <div class="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-amber-500 blur-3xl"></div>
+                <div class="absolute -bottom-20 -left-20 w-80 h-80 rounded-full bg-blue-500 blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 reveal">
+                <span class="legal-pill inline-flex items-center gap-2 bg-amber-500 text-slate-950 text-[10px] font-extrabold uppercase px-4 py-2 rounded-full tracking-widest">
+                    <span class="material-icons text-[14px]">lock</span> Legal
+                </span>
+                <h1 class="text-4xl md:text-5xl font-black tracking-tight">Privacy Policy</h1>
+                <p class="text-sm text-gray-300 max-w-xl mx-auto leading-relaxed">
+                    Last Updated: September 20, 2026
+                </p>
+            </div>
+        </section>
+
+        <section class="py-16 sm:py-20 bg-[#f5f7fb]">
+            <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+                    <!-- Content -->
+                    <div class="privacy-card lg:col-span-12 bg-white p-6 sm:p-10 rounded-3xl border border-gray-200 shadow-sm space-y-4 reveal">
+
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Silicon Radon Networks (Pvt) Ltd ("Ranking.lk", "we", "us", or "our") operates the Ranking.lk academic competition and student ranking platform, including this website, related mobile experiences, and connected services (collectively, the "Platform"). This Privacy Policy explains what personal information we collect, how we use and protect it, and the choices available to students, parents, and schools who use the Platform.
+                        </p>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            By creating an account, registering for a challenge, or otherwise using the Platform, you agree to the collection and use of information as described in this Policy. If you do not agree with this Policy, please do not use the Platform.
+                        </p>
+
+                        <div id="introduction" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">1. Introduction</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Ranking.lk is Sri Lanka's academic competition and student ranking platform, helping students benchmark their knowledge, track progress, and compete for rewards across grades, subjects, and provinces. Because many of our users are school-age students, we take extra care to protect personal data and to give parents visibility and control over their child's information.
+                            </p>
+                        </div>
+
+                        <div id="information-we-collect" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">2. Information We Collect</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">We collect the following categories of information:</p>
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed list-disc list-inside">
+                                <li><span class="font-bold text-slate-800">Account information:</span> name, date of birth, grade/year, school, district or province, email address, phone number, and a password or login credential.</li>
+                                <li><span class="font-bold text-slate-800">Parent/guardian information:</span> where a student account is linked to a parent, we may collect the parent's name, email, and phone number for verification and communication purposes.</li>
+                                <li><span class="font-bold text-slate-800">Academic and performance data:</span> challenge results, quiz answers, scores, ranking history, subject weaknesses identified through our AI diagnostic tools, and progress over time.</li>
+                                <li><span class="font-bold text-slate-800">Payment information:</span> for paid packages/subscriptions, billing details and transaction records are processed via our payment partners; we do not store full card numbers on our own servers.</li>
+                                <li><span class="font-bold text-slate-800">Technical data:</span> IP address, device and browser type, operating system, pages visited, and approximate location, collected automatically when you use the Platform.</li>
+                                <li><span class="font-bold text-slate-800">Communications:</span> messages you send us via the contact form, email, phone, or social media, including inquiry type and content.</li>
+                            </ul>
+                        </div>
+
+                        <div id="how-we-use" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">3. How We Use Your Information</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">We use the information we collect to:</p>
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed list-disc list-inside">
+                                <li>Create and manage student, parent, and school accounts.</li>
+                                <li>Operate leaderboards, run challenges, and calculate rankings by grade, subject, and province.</li>
+                                <li>Generate AI-powered weakness diagnostics and personalized study recommendations.</li>
+                                <li>Process package subscriptions, payments, and rewards such as trophies, medals, and cash prizes.</li>
+                                <li>Communicate with you about your account, results, offers, and platform updates.</li>
+                                <li>Monitor, secure, and improve the Platform, and detect fraud or misuse (e.g. exam or challenge cheating).</li>
+                                <li>Comply with legal obligations and enforce our Terms of Service.</li>
+                            </ul>
+                        </div>
+
+                        <div id="cookies" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">4. Cookies &amp; Tracking Technologies</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We use cookies and similar technologies to keep you logged in, remember your preferences, understand how the Platform is used, and improve performance. You can control or disable cookies through your browser settings; however, some features of the Platform, such as staying logged in or saving your leaderboard filters, may not work properly if cookies are disabled.
+                            </p>
+                        </div>
+
+                        <div id="sharing" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">5. Data Sharing &amp; Third Parties</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">We do not sell your personal information. We may share information with:</p>
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed list-disc list-inside">
+                                <li><span class="font-bold text-slate-800">Service providers</span> who help us operate the Platform, such as hosting, payment processing, analytics, and communication tools, under confidentiality obligations.</li>
+                                <li><span class="font-bold text-slate-800">Partner schools and institutions</span> that you or your school have chosen to associate your account with, for participation and results purposes.</li>
+                                <li><span class="font-bold text-slate-800">Public leaderboards</span>, where certain information such as your display name, grade, and ranking may be visible to other users, consistent with the competitive nature of the Platform. You may contact us to request how your name is displayed publicly.</li>
+                                <li><span class="font-bold text-slate-800">Legal and regulatory authorities</span> where required by law, to protect our rights, or to protect the safety of our users.</li>
+                            </ul>
+                        </div>
+
+                        <div id="security" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">6. Data Security</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We use administrative, technical, and physical safeguards designed to protect your personal information from unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet or electronic storage is completely secure, and we cannot guarantee absolute security.
+                            </p>
+                        </div>
+
+                        <div id="children" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">7. Children's Privacy</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Many Ranking.lk users are school-age students. Where a student is below the age of legal consent in their jurisdiction, account registration should be completed or approved by a parent or guardian, who may review, update, or request deletion of the student's information at any time by contacting us. We do not knowingly collect more information from children than is necessary to provide the Platform's academic and ranking features.
+                            </p>
+                        </div>
+
+                        <div id="rights" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">8. Your Rights &amp; Choices</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">Depending on your location, you may have the right to:</p>
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed list-disc list-inside">
+                                <li>Access, correct, or update the personal information we hold about you.</li>
+                                <li>Request deletion of your account and associated personal data, subject to legal and record-keeping requirements.</li>
+                                <li>Opt out of marketing communications at any time by using the unsubscribe link or contacting us directly.</li>
+                                <li>Object to or restrict certain processing of your data.</li>
+                            </ul>
+                            <p class="text-sm text-slate-600 leading-relaxed">To exercise any of these rights, please contact us using the details in Section 11.</p>
+                        </div>
+
+                        <div id="retention" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">9. Data Retention</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We retain personal information for as long as your account is active or as needed to provide the Platform, comply with our legal obligations, resolve disputes, and enforce our agreements. Academic and ranking history may be retained in aggregated or anonymized form after account closure for statistical and historical leaderboard purposes.
+                            </p>
+                        </div>
+
+                        <div id="changes" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">10. Changes to This Policy</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                We may update this Privacy Policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. We will post the updated version on this page with a revised "Last Updated" date. Continued use of the Platform after changes take effect constitutes acceptance of the revised Policy.
+                            </p>
+                        </div>
+
+                        <div id="contact" class="privacy-section space-y-3 scroll-mt-28">
+                            <h2 class="text-xl font-black text-[#0c2447]">11. Contact Us</h2>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:
+                            </p>
+                            <div class="contact-box bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 text-sm text-slate-700 space-y-2">
+                                <p class="font-bold text-[#0c2447]">Silicon Radon Networks (Pvt) Ltd - Ranking.lk</p>
+                                <p><span class="material-icons align-middle text-amber-500 text-sm mr-1">email</span> info@ranking.lk</p>
+                                <p><span class="material-icons align-middle text-amber-500 text-sm mr-1">phone</span> +94 11 754 4801</p>
+                                <p><span class="material-icons align-middle text-amber-500 text-sm mr-1">place</span> Colombo, Sri Lanka</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <button id="back-to-top"
+        class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-[#0c2447] text-white shadow-xl shadow-slate-900/20 opacity-0 translate-y-3 pointer-events-none transition-all duration-300 hover:bg-[#123e75] hover:-translate-y-1"
+        aria-label="Back to top">
+        <span class="material-icons text-lg">arrow_upward</span>
+    </button>
+
+    <!-- FOOTER -->
+   <footer class="bg-[#0b1c33] text-gray-400 pt-8 sm:pt-10 pb-6 border-t border-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Top Links Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-8 pb-6 sm:pb-8">
+            <!-- Brand Column -->
+            <div class="sm:col-span-2 lg:col-span-2">
+                <a href="index.html" class="flex items-center gap-2 sm:gap-3 group" aria-label="Ranking.lk home">
+                    <img src="assets/images/ranking-logo-footer.jpg" alt="Ranking.lk - Kingdom of Rankers" class="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-200">
+                </a>
+                <p class="text-xs leading-relaxed text-gray-400 max-w-xs mt-3">
+                    Sri Lanka's premier academic competition and student ranking platform. Empowering students to benchmark knowledge, win rewards, and discover new educational possibilities.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Study</h4>
+                <ul class="space-y-3 text-xs">
+                    <li><a href="packages.html" class="hover:text-amber-500 transition">O/L Science Booster</a></li>
+                    <li><a href="packages.html" class="hover:text-amber-500 transition">A/L Maths Mastery</a></li>
+                    <li><a href="leaderboards.html" class="hover:text-amber-500 transition">National Leaderboard</a></li>
+                    <li><a href="packages.html" class="hover:text-amber-500 transition">Pricing Plans</a></li>
+                </ul>
+            </div>
+
+            <!-- Portal -->
+            <div>
+                <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Student Portal</h4>
+                <ul class="space-y-3 text-xs">
+                    <li><a href="/login" class="hover:text-amber-500 transition">Student Sign In</a></li>
+                    <li><a href="/register" class="hover:text-amber-500 transition">Student Register</a></li>
+                    <li><a href="how-it-works.html" class="hover:text-amber-500 transition">How It Works</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact info -->
+            <div>
+                <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-5">Contact Us</h4>
+                <ul class="space-y-3 text-xs">
+                    <li class="flex items-center gap-2">
+                        <span class="material-icons text-amber-500 text-sm">phone</span>
+                        <span>+94 11 754 4801</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-icons text-amber-500 text-sm">email</span>
+                        <span>info@ranking.lk</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="material-icons text-amber-500 text-sm">place</span>
+                        <span>Colombo, Sri Lanka</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Centered Social Media Icons -->
+        <div class="py-6 border-t border-b border-gray-800 flex justify-center items-center gap-3">
+            <a href="https://web.facebook.com/ranking.lk/?_rdc=1&_rdr#" class="w-8 h-8 bg-gray-900 hover:bg-amber-500 rounded-lg flex items-center justify-center text-gray-400 hover:text-slate-950 transition"><i class="fab fa-facebook-f text-xs"></i></a>
+            <a href="#" class="w-8 h-8 bg-gray-900 hover:bg-amber-500 rounded-lg flex items-center justify-center text-gray-400 hover:text-slate-950 transition"><i class="fab fa-instagram text-xs"></i></a>
+            <a href="#" class="w-8 h-8 bg-gray-900 hover:bg-amber-500 rounded-lg flex items-center justify-center text-gray-400 hover:text-slate-950 transition"><i class="fab fa-linkedin-in text-xs"></i></a>
+            <a href="#" class="w-8 h-8 bg-gray-900 hover:bg-amber-500 rounded-lg flex items-center justify-center text-gray-400 hover:text-slate-950 transition"><i class="fab fa-youtube text-xs"></i></a>
+        </div>
+
+        <!-- Bottom Copyright Bar -->
+        <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-[14px] text-white text-center md:text-left">
+            <div>
+                &copy; 2026 All Rights Reserved | RANKING.LK | Designed and Developed by Silicon Radon Networks (Pvt) Ltd
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="privacy-policy.html" class="hover:text-white transition">Privacy Policy</a>
+                <a href="terms-of-service.html" class="hover:text-white transition">Terms of Service</a>
+                <a href="cookie-policy.html" class="hover:text-white transition">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+<script>
+(function(){
+    const btn = document.getElementById('back-to-top');
+    if(btn){
+        const toggle = () => {
+            const visible = window.scrollY > 500;
+            btn.classList.toggle('opacity-0', !visible);
+            btn.classList.toggle('translate-y-3', !visible);
+            btn.classList.toggle('pointer-events-none', !visible);
+        };
+        window.addEventListener('scroll', toggle, {passive:true});
+        toggle();
+        btn.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+    }
+})();
+</script>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
